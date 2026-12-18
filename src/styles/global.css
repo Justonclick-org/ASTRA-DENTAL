@@ -5004,3 +5004,7 @@ body.menu-open .sticky-appointment-btn { display: none; }
   .nav-book-btn { padding: 8px 14px; font-size: 0.82rem; }
   .logo-image { height: 42px; }
 }
+
+/* Developer credit link in footer */
+.footer-credit-link { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
+.footer-credit-link:hover { color: var(--secondary-light); }

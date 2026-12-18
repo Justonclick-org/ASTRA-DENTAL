@@ -108,7 +108,17 @@ function Footer() {
       {/* ── Bottom Legal Bar ── */}
       <div className="footer-bottom">
         <div className="container footer-bottom-inner">
-          <p>© 2026 Astra Dental Clinic · Designed &amp; Developed by <strong>Justonclik Team</strong></p>
+          <p>
+            © 2026 Astra Dental Clinic · Designed &amp; Developed by{' '}
+            <a
+              href="https://justonclick.in"
+              target="_blank"
+              rel="noopener"
+              className="footer-credit-link"
+            >
+              <strong>Justonclik Team</strong>
+            </a>
+          </p>
           <div className="footer-legal-links">
             <Link to="/privacy-policy">Privacy Policy</Link>
             <Link to="/terms-conditions">Terms &amp; Conditions</Link>
