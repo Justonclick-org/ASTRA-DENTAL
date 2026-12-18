@@ -1,11 +1,16 @@
 import { useEffect, useRef } from 'react'
 import { useLocation } from 'react-router-dom'
-import { trackEvent } from './gtm'
+import { trackEvent, trackMetaPageView } from './gtm'
 
 const SERVICE_PAGES = {
   '/dental-implants': 'Dental Implants',
   '/root-canal-treatment': 'RCT',
   '/teeth-whitening': 'Teeth Whitening',
+  '/braces-aligners': 'Braces & Aligners',
+  '/smile-makeover-chembur': 'Smile Makeover',
+  '/smile-makeover': 'Smile Makeover',
+  '/cosmetic-dentistry': 'Cosmetic Dentistry',
+  '/pediatric-dentistry': 'Pediatric Dentistry',
 }
 
 function AnalyticsTracker() {
@@ -14,11 +19,11 @@ function AnalyticsTracker() {
 
   useEffect(() => {
     if (lastTrackedPath.current === pathname) return
+    const isFirstPage = lastTrackedPath.current === ''
     lastTrackedPath.current = pathname
-    trackEvent('page_view', {
-      page_path: pathname,
-      page_location: globalThis.location.href,
-    })
+    // First Meta PageView comes from index.html; send one per in-app page change
+    if (!isFirstPage) trackMetaPageView()
+    // page_view itself is recorded automatically by GA4 (see analytics/gtm.js)
 
     if (SERVICE_PAGES[pathname]) {
       trackEvent('service_page_view', {

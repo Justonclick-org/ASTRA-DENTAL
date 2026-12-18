@@ -38,6 +38,7 @@ function ContactForm() {
     ].join('\n'))
 
     trackEvent('contact_form_submit', { form_name: 'contact' })
+    trackEvent('generate_lead', { form_name: 'contact' })
     setSubmitted(true)
     globalThis.location.href = `mailto:${siteConfig.email}?subject=${subject}&body=${body}`
   }

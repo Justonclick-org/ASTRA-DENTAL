@@ -78,6 +78,7 @@ function AppointmentForm({ onSuccess }) {
     trackEvent('appointment_form_submit', {
       booking_method: 'whatsapp',
     })
+    trackEvent('generate_lead', { form_name: 'appointment', booking_method: 'whatsapp' })
     trackEvent('appointment_booked', {
       booking_method: 'whatsapp',
       booking_status: 'request_sent_to_whatsapp',

@@ -234,6 +234,7 @@ function SmileLeadForm() {
     e.preventDefault()
     const e2 = validate()
     if (Object.keys(e2).length) { setErrors(e2); return }
+    trackEvent('generate_lead', { form_name: 'smile_consultation' })
     setSubmitted(true)
   }
 
