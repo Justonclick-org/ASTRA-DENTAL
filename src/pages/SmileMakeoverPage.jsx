@@ -80,7 +80,7 @@ const BA_CASES = [
 
 /* ── Doctor credentials ────────────────────────────────────── */
 const DR_POINTS = [
-  'Guinness World Record Holder — Most Gum (Periodontal) Surgeries Performed',
+  'World Record Holder — Most Gum (Periodontal) Surgeries Performed',
   'MDS — Periodontology & Implantology (SDC Chennai)',
   'Specialist in Advanced Cosmetic Dentistry & Smile Makeovers',
   'Digital Smile Design (DSD) Certified Practitioner',
@@ -129,7 +129,7 @@ const FAQS = [
   },
   {
     q: 'Why choose Dr. Amit Pawar for a Smile Makeover in Chembur?',
-    a: "Dr. Amit Pawar is a Guinness World Record Holder in Implant Dentistry, an MDS-qualified specialist in Periodontology & Implantology, and a Digital Smile Design certified practitioner. With 15+ years of experience and 5000+ smile transformations, he combines clinical precision with an artist's eye. Astra Dental Clinic is located in Chembur, Mumbai.",
+    a: "Dr. Amit Pawar is a World Record Holder in Implant Dentistry, an MDS-qualified specialist in Periodontology & Implantology, and a Digital Smile Design certified practitioner. With 15+ years of experience and 5000+ smile transformations, he combines clinical precision with an artist's eye. Astra Dental Clinic is located in Chembur, Mumbai.",
   },
   {
     q: 'Can Smile Design fix a gummy smile?',
@@ -311,7 +311,7 @@ function SmileMakeoverPage() {
     <>
       <SEOComponent
         title="Smile Design & Smile Makeover in Chembur Mumbai | Dr. Amit Pawar | Astra Dental"
-        description="Stop hiding behind a closed-lip smile. Expert Smile Design & Makeover in Chembur, Mumbai by Dr. Amit Pawar — Guinness World Record Holder. Veneers, gummy smile, gaps, crooked teeth fixed. Book free analysis."
+        description="Stop hiding behind a closed-lip smile. Expert Smile Design & Makeover in Chembur, Mumbai by Dr. Amit Pawar — World Record Holder. Veneers, gummy smile, gaps, crooked teeth fixed. Book free analysis."
         keywords="smile design Chembur, smile makeover Mumbai, veneer dentist Chembur, gummy smile treatment Mumbai, crooked teeth Chembur, dental veneers Chembur, Dr Amit Pawar smile design, best cosmetic dentist Chembur"
         path="/smile-makeover-chembur"
         schema={[buildSmileFaqSchema()]}
@@ -330,7 +330,7 @@ function SmileMakeoverPage() {
             </h1>
             <h2 className="sm-hero-h2">SMILE DESIGN &amp; RECONSTRUCTIVE MAKEOVERS — CHEMBUR, MUMBAI</h2>
             <p className="sm-hero-sub">
-              Advanced Smile Design &amp; Makeover by Dr. Amit Pawar — Guinness World Record Holder.
+              Advanced Smile Design &amp; Makeover by Dr. Amit Pawar — World Record Holder.
               Gummy smile, crooked teeth, gaps, dark teeth, veneers — one expert, one clinic, one plan.
             </p>
             <div className="sm-hero-actions">
@@ -347,7 +347,7 @@ function SmileMakeoverPage() {
               </a>
             </div>
             <div className="sm-hero-trust">
-              <div className="sm-trust-item"><FaCheckCircle /> Guinness World Record Holder</div>
+              <div className="sm-trust-item"><FaCheckCircle /> World Record Holder</div>
               <div className="sm-trust-item"><FaCheckCircle /> MDS — Periodontology &amp; Implantology</div>
               <div className="sm-trust-item"><FaCheckCircle /> Digital Smile Design (DSD) Certified</div>
             </div>
@@ -475,7 +475,7 @@ function SmileMakeoverPage() {
           <h2 className="sm-about-name">Dr. Amit Rajabhau Pawar</h2>
           <p className="sm-about-qual">BDS (GDC Mumbai) · MDS (SDC Chennai) · Periodontology &amp; Implantology</p>
           <p className="sm-about-award">
-            <strong>Guinness World Record Holder</strong> — awarded for performing the highest
+            <strong>World Record Holder</strong> — awarded for performing the highest
             number of gum (periodontal) surgeries, establishing unparalleled precision in gum
             aesthetics and smile design.
           </p>

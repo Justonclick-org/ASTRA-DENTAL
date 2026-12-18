@@ -22,7 +22,7 @@ export const heroData = {
   badges: ['Smile Design Expert', 'World Record Holder', 'Chembur, Mumbai'],
   stats: [
     { label: 'Happy Patients', value: '5000+' },
-    { label: 'Years Experience', value: '15+' },
+    { label: 'Years Experience', value: '5+' },
     { label: 'Satisfaction Rate', value: '98%' },
     { label: 'On Google', value: '★★★★★', link: siteConfig.googleReviewsUrl },
   ],
@@ -50,7 +50,7 @@ export const whyChooseData = [
   {
     icon: '🏆',
     title: 'World Record Holder',
-    desc: 'Guinness World Record for performing the highest number of gum (periodontal) surgeries.',
+    desc: 'World Record for performing the highest number of gum (periodontal) surgeries.',
   },
   {
     icon: '🦷',
@@ -125,7 +125,7 @@ export const beforeAfterCases = [
 
 export const aboutDoctorPoints = [
   'Smile Design Expert',
-  'Guinness World Record Holder — Most Gum (Periodontal) Surgeries Performed',
+  'World Record Holder — Most Gum (Periodontal) Surgeries Performed',
   'Specialist in Advanced Cosmetic Dentistry & Smile Makeovers',
   'Thousands of Successful Smile Transformations',
   'Passionate About Precision, Aesthetics & Patient Comfort',

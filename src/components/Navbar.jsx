@@ -6,12 +6,14 @@
  * Contact: justonclick@2026
  */
 
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { FaBars, FaTimes, FaChevronDown } from 'react-icons/fa'
+import { FaBars, FaTimes, FaChevronDown, FaSearch } from 'react-icons/fa'
 import { useBooking } from '../context/BookingContext'
 import { problemsWeSolve } from '../data/homeData'
 import astraLogo from '../assets/logo-horizontal.png'
+
+const SearchModal = lazy(() => import('./SearchModal'))
 
 const navItems = [
   { label: 'Home',         path: '/' },
@@ -31,7 +33,22 @@ function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const [mobileDropdownOpen, setMobileDropdownOpen] = useState(false)
+  const [searchOpen, setSearchOpen] = useState(false)
   const { openBooking } = useBooking()
+
+  // Open search with Ctrl+K / Cmd+K, or "/" when not typing in a field
+  useEffect(() => {
+    const onKey = (e) => {
+      const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable
+      if ((e.key === 'k' && (e.ctrlKey || e.metaKey)) || (e.key === '/' && !typing)) {
+        e.preventDefault()
+        setIsOpen(false)
+        setSearchOpen(true)
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [])
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20)
@@ -92,15 +109,32 @@ function Navbar() {
           </button>
         </nav>
 
-        <button
-          type="button"
-          className="menu-btn"
-          onClick={() => setIsOpen((prev) => !prev)}
-          aria-label="Toggle menu"
-        >
-          {isOpen ? <FaTimes /> : <FaBars />}
-        </button>
+        <div className="nav-actions">
+          <button
+            type="button"
+            className="search-btn"
+            onClick={() => { setIsOpen(false); setSearchOpen(true) }}
+            aria-label="Search the website"
+            title="Search (Ctrl+K)"
+          >
+            <FaSearch />
+          </button>
+          <button
+            type="button"
+            className="menu-btn"
+            onClick={() => setIsOpen((prev) => !prev)}
+            aria-label="Toggle menu"
+          >
+            {isOpen ? <FaTimes /> : <FaBars />}
+          </button>
+        </div>
       </div>
+
+      {searchOpen && (
+        <Suspense fallback={null}>
+          <SearchModal onClose={() => setSearchOpen(false)} />
+        </Suspense>
+      )}
     </header>
   )
 }

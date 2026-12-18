@@ -327,7 +327,7 @@ Hero Metrics:
 
 5000+ Happy Patients
 
-15+ Years Experience
+5+ Years Experience
 
 98% Satisfaction Rate
 

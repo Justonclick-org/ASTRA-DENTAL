@@ -27,7 +27,7 @@ export const orthoCandidateSigns = [
 export const orthoDoctors = [
   {
     name: 'Dr. Manjiri Bhate',
-    title: 'Specialist Orthodontist | 10+ Years Experience',
+    title: 'Specialist Orthodontist | 5+ Years Experience',
     bio: 'Dr. Bhate focuses exclusively on orthodontic treatment, including:',
     points: ['Clear Aligners', 'Ceramic Braces', 'Self-Ligating Braces', 'Adult Orthodontics', 'Teen Orthodontics', 'Bite Correction'],
   },

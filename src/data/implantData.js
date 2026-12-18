@@ -14,7 +14,7 @@ import zygomaticXray from '../assets/images/case-zygomatic2.jpg'
 
 export const implantTrustBar = [
   'MDS — Periodontology & Implantology',
-  'Guinness World Record Holder',
+  'World Record Holder',
   'Bone Grafting & Zygomatic Implant Specialist',
   '100% Ethical, Transparent Pricing',
 ]
