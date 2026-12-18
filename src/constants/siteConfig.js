@@ -30,8 +30,7 @@ export const siteConfig = {
     linkedin: 'https://www.linkedin.com/',
   },
   operatingHours: [
-    'Monday – Saturday: 10:00 AM – 9:00 PM',
-    'Sunday: By Appointment Only',
+    'Monday – Sunday: 10:00 AM – 10:00 PM (Open all 7 days)',
   ],
   registrationNumber: 'Reg. No. A-47594',
   googleReviewsUrl: 'https://share.google/0uxxvXTn1kpOgbmes',

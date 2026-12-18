@@ -6,13 +6,14 @@
  * Contact: justonclick@2026
  */
 
-import bracesImg from '../assets/images/IMG_1862.PNG'
-import smileBWImg from '../assets/images/IMG_1861.PNG'
+import bracesImg from '../assets/images/braces-model.jpg'
+import smileBWImg from '../assets/images/smile-bw.jpg'
 import implantModelImg from '../assets/images/treatment-implant2.jpg'
 import rootCanalModelImg from '../assets/images/treatment-rootcanal2.jpg'
 import whiteningImg from '../assets/images/treatment-whitening2.jpg'
 import veneersImg from '../assets/images/treatment-veneers2.jpg'
 import pediatricImg from '../assets/images/treatment-pediatric2.jpg'
+import gumImg from '../assets/images/IMG_1886.JPG.jpeg' // clinic treatment room
 
 export const treatments = [
   {
@@ -199,6 +200,39 @@ export const treatments = [
       { question: "When should my child's first dental visit happen?", answer: 'By their first birthday, or within 6 months of the first tooth appearing — whichever comes first. Early visits establish trust and detect problems early.' },
       { question: 'Are baby teeth important if they fall out anyway?', answer: 'Absolutely. Primary teeth guide permanent teeth into position, support speech development, and enable proper nutrition. Losing them too early can cause alignment issues.' },
       { question: 'My child is afraid of dentists — what do you do?', answer: 'Our pediatric approach includes a gentle introduction to the clinic, child-friendly language, and behavior guidance techniques to make every visit a positive experience.' },
+    ],
+  },
+  {
+    slug: 'gum-treatment',
+    title: 'Gum Treatment',
+    image: gumImg,
+    shortDescription: 'Specialist treatment for bleeding, swollen or receding gums by an MDS Periodontist — including laser-assisted gum therapy.',
+    highlights: [
+      { stat: '30–60 min', label: 'Per Session' },
+      { stat: '1–4', label: 'Sessions' },
+      { stat: '24–72 hrs', label: 'Recovery' },
+    ],
+    whatIs:
+      "Gum (periodontal) treatment cares for the gums and bone that hold your teeth in place. Gum disease often starts silently as gingivitis — red, swollen gums that bleed when you brush — and can progress to periodontitis, where the gums pull away from the teeth, bone is lost and teeth may become loose. At Astra Dental, gum care is led by Dr. Amit Pawar, MDS in Periodontology & Implantology and World Record Holder for the highest number of gum (periodontal) surgeries. Treatment ranges from deep cleaning and laser-assisted therapy to perio-plastic surgery for receding gums and gummy smiles.",
+    benefits: [
+      'Stops gum bleeding, swelling and bad breath',
+      'Helps prevent tooth loosening and tooth loss',
+      'Laser-assisted options for comfort and faster healing',
+      'Covers exposed roots and reduces sensitivity (gum grafting)',
+      'Healthy gums support implants, crowns and smile makeovers',
+    ],
+    whoNeedsIt:
+      'Anyone with gums that bleed while brushing or flossing, red or swollen gums, persistent bad breath, receding gums or teeth that look longer, sensitivity near the gum line, pus between teeth and gums, or teeth that feel loose or have shifted. Smokers, people with diabetes and pregnant women are at higher risk and benefit from regular gum check-ups.',
+    procedure:
+      'Your periodontist first measures gum pocket depths and takes X-rays to check bone levels. Early gum disease is treated with professional scaling and polishing. Deeper pockets need scaling and root planing (deep cleaning) under local anaesthesia, sometimes combined with laser-assisted disinfection. Advanced cases may need flap surgery or bone regeneration, while receding gums can be covered with gum grafting, and a gummy smile can be corrected with gum contouring. Regular maintenance visits every 3–6 months keep the results stable.',
+    recovery:
+      'After deep cleaning, gums may feel tender and teeth slightly sensitive for 1–3 days. Laser-assisted procedures usually cause less discomfort and swelling. After gum surgery or grafting, a soft diet is advised for about a week, and you will receive aftercare instructions and a follow-up review. Good brushing, flossing and regular maintenance visits are essential to keep gums healthy.',
+    faqs: [
+      { question: 'Are bleeding gums serious?', answer: 'Bleeding gums are usually the first sign of gum disease (gingivitis). At this stage it is fully reversible with professional cleaning and good home care. If ignored, it can progress to periodontitis, which damages the bone that supports your teeth.' },
+      { question: 'Is gum treatment painful?', answer: 'Deep cleaning and gum procedures are done under local anaesthesia, so you should feel little or no pain during treatment. Laser-assisted therapy typically means less bleeding, swelling and post-treatment discomfort.' },
+      { question: 'Can receding gums grow back?', answer: 'Gums do not grow back on their own, but receded gums can often be covered with a gum graft or other perio-plastic procedures. Treating the cause, such as gum disease or hard brushing, stops further recession.' },
+      { question: 'What is laser gum treatment?', answer: 'A dental laser is used to remove infected gum tissue and disinfect gum pockets, or to reshape gums for a gummy smile. It is a precise, minimally invasive option that usually heals faster than conventional methods. Your periodontist will advise whether it suits your case.' },
+      { question: 'How do I know if I need a gum specialist?', answer: 'See a periodontist if your gums bleed regularly, look swollen or receding, or if your teeth feel loose. A gum assessment measures pocket depths and bone levels so treatment can be matched to the stage of disease.' },
     ],
   },
   {

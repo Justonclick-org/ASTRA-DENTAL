@@ -11,7 +11,7 @@ import { FaWhatsapp, FaPhone, FaCheckCircle, FaChevronDown, FaMapMarkerAlt, FaCl
 import SEOComponent from '../components/SEOComponent'
 import { trackEvent } from '../analytics/gtm'
 import { siteConfig } from '../constants/siteConfig'
-import drAmitPhoto from '../assets/images/dr.amit.PNG'
+import drAmitPhoto from '../assets/images/dr-amit.jpg'
 import gummyBefore from '../assets/images/case-gummy2-before.jpg'
 import gummyAfter from '../assets/images/case-gummy2-after.jpg'
 import crookedBefore from '../assets/images/case-gaps-crooked-before.jpg'
@@ -532,7 +532,7 @@ function SmileMakeoverPage() {
               </div>
               <div className="sm-map-info-item">
                 <FaClock className="sm-map-info-icon" />
-                <span>Mon – Sat: 10 AM – 9 PM &nbsp;|&nbsp; Sunday: By Appointment</span>
+                <span>Open all 7 days: 10 AM – 10 PM</span>
               </div>
             </div>
           </div>

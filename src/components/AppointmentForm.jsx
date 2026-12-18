@@ -23,7 +23,7 @@ const SLOT_GROUPS = [
   },
   {
     label: 'Evening',
-    slots: ['16:00', '16:30', '17:00', '17:30', '18:00', '18:30', '19:00', '19:30', '20:00', '20:30'],
+    slots: ['16:00', '16:30', '17:00', '17:30', '18:00', '18:30', '19:00', '19:30', '20:00', '20:30', '21:00', '21:30'],
   },
 ]
 
@@ -32,11 +32,6 @@ function fmt12(t) {
   const ampm = h >= 12 ? 'PM' : 'AM'
   const hr = h % 12 || 12
   return `${hr}:${m.toString().padStart(2, '0')} ${ampm}`
-}
-
-function isSunday(dateStr) {
-  if (!dateStr) return false
-  return new Date(dateStr + 'T00:00:00').getDay() === 0
 }
 
 const initialForm = {
@@ -116,7 +111,6 @@ function AppointmentForm({ onSuccess }) {
   }
 
   const dateSelected = Boolean(form.date)
-  const sunday = isSunday(form.date)
 
   if (submitted) {
     return (
@@ -182,6 +176,7 @@ function AppointmentForm({ onSuccess }) {
           <option value="">Select treatment…</option>
           <option>Dental Implants</option>
           <option>Root Canal Treatment</option>
+          <option>Gum Treatment</option>
           <option>Braces &amp; Aligners</option>
           <option>Teeth Whitening</option>
           <option>Smile Makeover</option>
@@ -210,9 +205,6 @@ function AppointmentForm({ onSuccess }) {
           {dateSelected ? (
             <>
               Pick a Time Slot
-              {sunday && (
-                <span className="slot-sunday-note"> · Sunday — select any slot and we'll confirm</span>
-              )}
             </>
           ) : (
             <span className="slot-picker-hint">Select a date above to choose your time slot</span>

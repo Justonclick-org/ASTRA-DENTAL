@@ -6,7 +6,7 @@
  * Contact: justonclick@2026
  */
 
-import drAmitPhoto from '../assets/images/dr.amit.PNG'
+import drAmitPhoto from '../assets/images/dr-amit.jpg'
 import drManjiriPhoto from '../assets/images/dr-manjiri-bhate.jpg'
 
 export const doctors = [

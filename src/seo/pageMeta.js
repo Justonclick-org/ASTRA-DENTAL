@@ -115,6 +115,14 @@ export const pageMeta = {
       'pediatric dentist Chembur, kids dentist Chembur, child dentist Mumbai, children dental clinic Chembur, baby teeth treatment',
     priority: '0.8',
   },
+  '/gum-treatment': {
+    title: 'Gum Treatment in Chembur | Gum Specialist | Astra Dental',
+    description:
+      'Bleeding, swollen or receding gums? Gum treatment in Chembur by MDS Periodontist Dr. Amit Pawar — deep cleaning, laser gum therapy and gum grafting.',
+    keywords:
+      'gum treatment Chembur, gum specialist Chembur, periodontist Chembur, laser gum treatment Mumbai, bleeding gums treatment, receding gums treatment Mumbai, gum surgery Chembur, gum grafting Mumbai, pyorrhea treatment Chembur',
+    priority: '0.9',
+  },
   '/cosmetic-dentistry': {
     title: 'Cosmetic Dentist in Chembur | Astra Dental Clinic',
     description:
@@ -150,7 +158,7 @@ export const pageMeta = {
   '/contact': {
     title: 'Contact Astra Dental Clinic, Chembur | Address & Timings',
     description:
-      'Visit Astra Dental Clinic at Chembur Mayur CHSL, Tilak Nagar, Mumbai 400089. Open Mon–Sat 10 AM–9 PM. Call or WhatsApp +91 91377 52536 for appointments.',
+      'Visit Astra Dental Clinic at Chembur Mayur CHSL, Tilak Nagar, Mumbai 400089. Open 7 days, 10 AM–10 PM. Call or WhatsApp +91 91377 52536 for appointments.',
     keywords:
       'Astra Dental Clinic address, dentist near Tilak Nagar, dentist near Kurla, dental clinic Chembur West, emergency dentist Chembur',
     priority: '0.8',

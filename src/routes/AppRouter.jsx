@@ -69,6 +69,7 @@ function AppRouter() {
           path="/pediatric-dentistry"
           element={<TreatmentDetailPage slug="pediatric-dentistry" />}
         />
+        <Route path="/gum-treatment" element={<TreatmentDetailPage slug="gum-treatment" />} />
         <Route
           path="/cosmetic-dentistry"
           element={<TreatmentDetailPage slug="cosmetic-dentistry" />}

@@ -7,7 +7,7 @@
  */
 
 import fullMouthBefore from '../assets/images/new-images/Full mouth Pre.jpeg'
-import fullMouthAfter from '../assets/images/new-images/Full mouth rehabilitation-after.JPG'
+import fullMouthAfter from '../assets/images/case-fullmouth-rehab-after.jpg'
 import anteriorBefore from '../assets/images/case-singleimplant-before.jpg'
 import anteriorAfter from '../assets/images/case-singleimplant-after.jpg'
 import zygomaticXray from '../assets/images/case-zygomatic2.jpg'

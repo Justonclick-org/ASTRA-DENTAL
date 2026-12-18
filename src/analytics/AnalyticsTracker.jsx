@@ -11,6 +11,7 @@ const SERVICE_PAGES = {
   '/smile-makeover': 'Smile Makeover',
   '/cosmetic-dentistry': 'Cosmetic Dentistry',
   '/pediatric-dentistry': 'Pediatric Dentistry',
+  '/gum-treatment': 'Gum Treatment',
 }
 
 function AnalyticsTracker() {

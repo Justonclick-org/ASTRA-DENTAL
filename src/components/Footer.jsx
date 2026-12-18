@@ -19,7 +19,7 @@ function Footer() {
         {/* ── Brand ── */}
         <div className="footer-brand">
           <div className="footer-logo">
-            <img src={astraLogo} alt="Astra Dental" className="footer-logo-image" />
+            <img src={astraLogo} alt="Astra Dental" className="footer-logo-image" loading="lazy" />
           </div>
           <p className="footer-tagline">
             Perio-plastic, Laser, Implant &amp; Orthodontic Centre.
@@ -69,6 +69,7 @@ function Footer() {
             <li><Link to="/braces-aligners">Braces &amp; Aligners</Link></li>
             <li><Link to="/teeth-whitening">Teeth Whitening</Link></li>
             <li><Link to="/smile-makeover">Smile Makeover</Link></li>
+            <li><Link to="/gum-treatment">Gum Treatment</Link></li>
             <li><Link to="/cosmetic-dentistry">Cosmetic Dentistry</Link></li>
             <li><Link to="/pediatric-dentistry">Paediatric Care</Link></li>
           </ul>
@@ -92,12 +93,8 @@ function Footer() {
           <h4>Working Hours</h4>
           <div className="footer-hours">
             <div className="footer-hour-row">
-              <span>Monday – Saturday</span>
-              <span>10:00 AM – 9:00 PM</span>
-            </div>
-            <div className="footer-hour-row">
-              <span>Sunday</span>
-              <span>By Appointment</span>
+              <span>Monday – Sunday</span>
+              <span>10:00 AM – 10:00 PM</span>
             </div>
             <div className="footer-emergency">
               <span>Emergency Line</span>

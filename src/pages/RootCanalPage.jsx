@@ -257,7 +257,7 @@ function RootCanalPage() {
               </div>
               <div className="sm-map-info-item">
                 <FaClock className="sm-map-info-icon" />
-                <span>Mon – Sat: 10 AM – 9 PM &nbsp;|&nbsp; Sunday: By Appointment</span>
+                <span>Open all 7 days: 10 AM – 10 PM</span>
               </div>
             </div>
           </div>

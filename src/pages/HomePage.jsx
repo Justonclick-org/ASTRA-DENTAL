@@ -22,7 +22,7 @@ import {
 } from '../data/homeData'
 import { buildFaqSchema, buildLocalBusinessSchema } from '../services/schemaService'
 import { siteConfig } from '../constants/siteConfig'
-import drAmitPhoto from '../assets/images/dr.amit.PNG'
+import drAmitPhoto from '../assets/images/dr-amit.jpg'
 
 function HomePage() {
   const whatsappNumber = siteConfig.whatsapp.replace(/\D/g, '')
@@ -183,7 +183,7 @@ function HomePage() {
             </a>
             <div className="hp-tv-item">
               <FaClock className="hp-tv-icon" />
-              <span>Mon – Sat: 10:00 AM – 9:00 PM &nbsp;|&nbsp; Sunday: By Appointment</span>
+              <span>Open all 7 days: 10:00 AM – 10:00 PM</span>
             </div>
           </div>
           <div className="hp-tv-map">

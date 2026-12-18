@@ -69,13 +69,13 @@ export function buildLocalBusinessSchema() {
       'Gum Treatment and Perio-plastic Surgery',
       'Laser Dentistry',
     ].map((name) => ({ '@type': 'MedicalProcedure', name })),
-    // Sunday is by appointment only, so it is deliberately not listed as open hours.
+    // Must match the Google Business Profile: open all 7 days, 10 AM – 10 PM.
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
         opens: '10:00',
-        closes: '21:00',
+        closes: '22:00',
       },
     ],
     sameAs: [

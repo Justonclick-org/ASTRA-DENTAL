@@ -6,10 +6,10 @@
  * Contact: justonclick@2026
  */
 
-import bracesImg from '../assets/images/IMG_1862.PNG'
-import smileResultImg from '../assets/images/IMG_1860.PNG'
-import smileBWImg from '../assets/images/IMG_1861.PNG'
-import smileMaleBWImg from '../assets/images/IMG_1863.PNG'
+import bracesImg from '../assets/images/braces-model.jpg'
+import smileResultImg from '../assets/images/smile-result.jpg'
+import smileBWImg from '../assets/images/smile-bw.jpg'
+import smileMaleBWImg from '../assets/images/smile-male-bw.jpg'
 import clinicLoungeImg from '../assets/images/IMG_1775.JPG.jpeg'
 
 export const blogPosts = [

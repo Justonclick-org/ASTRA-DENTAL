@@ -33,6 +33,7 @@ export const problemsWeSolve = [
   { problem: 'I have a missing tooth', link: '/dental-implants' },
   { problem: 'My teeth are yellow', link: '/smile-makeover-chembur' },
   { problem: 'I have tooth pain', link: '/root-canal-treatment' },
+  { problem: 'My gums bleed', link: '/gum-treatment' },
   { problem: 'I have broken teeth', link: '/smile-makeover-chembur' },
   { problem: 'I have gaps between teeth', link: '/braces-aligners' },
   { problem: 'My teeth are crooked', link: '/braces-aligners' },
