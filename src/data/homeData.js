@@ -125,7 +125,7 @@ export const beforeAfterCases = [
 
 export const aboutDoctorPoints = [
   'Smile Design Expert',
-  'World Record Holder — Most Gum (Periodontal) Surgeries Performed',
+  'World record holder - maximum gum plastic (Periodontal Plastic) Surgeries and microsurgeries performed.',
   'Specialist in Advanced Cosmetic Dentistry & Smile Makeovers',
   'Thousands of Successful Smile Transformations',
   'Passionate About Precision, Aesthetics & Patient Comfort',

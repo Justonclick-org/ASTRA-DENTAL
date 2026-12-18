@@ -21,7 +21,7 @@ function PricingPage() {
         path="/pricing"
       />
       <section className="container inner-page">
-        <SectionTitle eyebrow="Pricing" title="Transparent Sample Pricing" />
+        <SectionTitle as="h1" eyebrow="Pricing" title="Dental Treatment Cost in Chembur" accentTitle="Transparent Pricing" />
         <div className="grid grid-3">
           {pricingItems.map((item) => (
             <PricingCard key={item.service} item={item} />

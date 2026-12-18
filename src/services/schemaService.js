@@ -6,21 +6,28 @@
  * Contact: justonclick@2026
  */
 
-import { siteConfig } from '../constants/siteConfig'
+import { siteConfig } from '../constants/siteConfig.js'
 
 export function buildLocalBusinessSchema() {
+  const base = siteConfig.canonicalBaseUrl
   return {
     '@context': 'https://schema.org',
     '@type': 'Dentist',
+    '@id': `${base}/#dentist`,
     name: siteConfig.brandName,
-    image: `${siteConfig.canonicalBaseUrl}/og-image.svg`,
-    url: siteConfig.canonicalBaseUrl,
+    alternateName: siteConfig.shortName,
+    description:
+      'Dental clinic in Chembur, Mumbai led by Dr. Amit Pawar (MDS, Periodontology & Implantology). Dental implants, root canal, braces, clear aligners, teeth whitening, smile makeover and pediatric dentistry.',
+    url: `${base}/`,
+    image: `${base}/og-image.jpg`,
+    logo: `${base}${siteConfig.logo}`,
     telephone: siteConfig.phone,
     email: siteConfig.email,
     priceRange: '₹₹',
+    currenciesAccepted: 'INR',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Bldg. No. 123, Chembur Mayur CHSL, Dakshata Housing Society, Chembur West, Tilak Nagar',
+      streetAddress: 'Bldg. No. 123, Chembur Mayur CHSL, Dakshata Housing Society, Chembur West, Tilak Nagar, Kurla',
       addressLocality: 'Mumbai',
       addressRegion: 'Maharashtra',
       postalCode: '400089',
@@ -28,26 +35,41 @@ export function buildLocalBusinessSchema() {
     },
     geo: {
       '@type': 'GeoCoordinates',
-      latitude: '19.0611',
-      longitude: '72.8997',
+      latitude: 19.0611,
+      longitude: 72.8997,
     },
-    employee: {
-      '@type': 'Person',
-      name: 'Dr. Amit Rajabhau Pawar',
-      jobTitle: 'Founder & Principal Dentist',
-      hasCredential: 'BDS (GDC Mumbai), MDS in Periodontology & Implantology (SDC, Chennai)',
-      description: 'World Record Holder | Specialist in Periodontology, Implantology & Perio-plastic Surgery',
-      worksFor: siteConfig.brandName,
-    },
-    medicalSpecialty: [
-      'Dentistry',
-      'Periodontology',
-      'Implantology',
-      'Laser Dentistry',
-      'Perio-plastic Surgery',
-      'Cosmetic Dentistry',
-      'Orthodontics',
+    hasMap: siteConfig.mapLink,
+    areaServed: ['Chembur', 'Tilak Nagar', 'Kurla', 'Ghatkopar', 'Mumbai'].map((name) => ({
+      '@type': 'Place',
+      name,
+    })),
+    employee: [
+      {
+        '@type': 'Person',
+        name: 'Dr. Amit Rajabhau Pawar',
+        jobTitle: 'Founder & Principal Dentist — Periodontist & Implantologist',
+        description: 'BDS (GDC Mumbai), MDS in Periodontology & Implantology (SDC, Chennai). World Record Holder.',
+      },
+      {
+        '@type': 'Person',
+        name: 'Dr. Manjiri Bhate',
+        jobTitle: 'Specialist Orthodontist',
+        description: 'BDS (GDC Mumbai), MDS Orthodontics (SDC, Chennai).',
+      },
     ],
+    medicalSpecialty: 'https://schema.org/Dentistry',
+    availableService: [
+      'Dental Implants',
+      'Root Canal Treatment',
+      'Braces and Clear Aligners',
+      'Teeth Whitening',
+      'Smile Makeover and Veneers',
+      'Pediatric Dentistry',
+      'Cosmetic Dentistry',
+      'Gum Treatment and Perio-plastic Surgery',
+      'Laser Dentistry',
+    ].map((name) => ({ '@type': 'MedicalProcedure', name })),
+    // Sunday is by appointment only, so it is deliberately not listed as open hours.
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',
@@ -55,19 +77,11 @@ export function buildLocalBusinessSchema() {
         opens: '10:00',
         closes: '21:00',
       },
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: 'Sunday',
-        opens: '00:00',
-        closes: '00:00',
-        description: 'By Appointment Only',
-      },
     ],
     sameAs: [
       siteConfig.socialLinks.instagram,
       siteConfig.socialLinks.facebook,
       siteConfig.socialLinks.youtube,
-      siteConfig.googleReviewsUrl,
     ],
   }
 }

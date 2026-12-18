@@ -13,8 +13,9 @@ import { fadeUp } from '../animations/motionVariants'
  * accentTitle — italic gold phrase appended after title
  * e.g. title="Patient-First" accentTitle="Clinical Excellence"
  * renders: Patient-First <em>Clinical Excellence</em>
+ * as — heading tag (default h2); use "h1" on pages without a PageBanner/Hero
  */
-function SectionTitle({ eyebrow, title, accentTitle, description }) {
+function SectionTitle({ eyebrow, title, accentTitle, description, as: Heading = 'h2' }) {
   return (
     <motion.div
       className="section-title"
@@ -24,10 +25,10 @@ function SectionTitle({ eyebrow, title, accentTitle, description }) {
       viewport={{ once: true }}
     >
       {eyebrow && <p className="eyebrow">{eyebrow}</p>}
-      <h2>
+      <Heading>
         {title}
         {accentTitle && <> <em>{accentTitle}</em></>}
-      </h2>
+      </Heading>
       {description && <p className="section-description">{description}</p>}
     </motion.div>
   )

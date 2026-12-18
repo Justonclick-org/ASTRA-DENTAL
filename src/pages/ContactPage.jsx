@@ -13,8 +13,11 @@ import ContactForm from '../components/ContactForm'
 import Button from '../components/Button'
 import { contactInfo } from '../data/contactData'
 import { trackEvent } from '../analytics/gtm'
+import { buildLocalBusinessSchema } from '../services/schemaService'
 
 import bannerImg from '../assets/images/IMG_1776.JPG.jpeg'
+
+const contactSchema = [buildLocalBusinessSchema()]
 
 function ContactPage() {
   return (
@@ -24,6 +27,7 @@ function ContactPage() {
         description="Contact Astra Dental Clinic in Chembur, Mumbai. Call or WhatsApp Dr. Amit Pawar on +91 91377 52536. Located at Chembur Mayur CHSL, Tilak Nagar, Kurla. Emergency dental care available."
         keywords="contact dentist Chembur, dental clinic contact Mumbai, Astra Dental Clinic phone, Dr Amit Pawar appointment, dentist near Tilak Nagar, dentist near Kurla Mumbai, emergency dentist Chembur"
         path="/contact"
+        schema={contactSchema}
       />
 
       <PageBanner

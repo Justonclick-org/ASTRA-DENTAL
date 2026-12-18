@@ -9,6 +9,7 @@
 import { useEffect } from 'react'
 import { defaultSeo } from '../seo/defaultSeo'
 import { siteConfig } from '../constants/siteConfig'
+import { pageMeta } from '../seo/pageMeta'
 
 function setMeta(attribute, value, content) {
   let element = document.head.querySelector(`meta[${attribute}="${value}"]`)
@@ -30,10 +31,14 @@ function SEOComponent({
   schema = [],
   noindex = false,
 }) {
-  const pageTitle = title || defaultSeo.title
-  const pageDescription = description || defaultSeo.description
-  const pageKeywords = keywords || defaultSeo.keywords
-  const canonical = `${siteConfig.canonicalBaseUrl}${path}`
+  // src/seo/pageMeta.js is the source of truth; props are a fallback for
+  // pages not listed there (it also feeds the build-time prerender).
+  const meta = pageMeta[path] || {}
+  const pageTitle = meta.title || title || defaultSeo.title
+  const pageDescription = meta.description || description || defaultSeo.description
+  const pageKeywords = meta.keywords || keywords || defaultSeo.keywords
+  const canonicalPath = meta.canonical || path
+  const canonical = `${siteConfig.canonicalBaseUrl}${canonicalPath === '/' ? '/' : canonicalPath}`
   const ogImage = image || defaultSeo.image
 
   useEffect(() => {
@@ -54,6 +59,7 @@ function SEOComponent({
     setMeta('property', 'og:image', ogImage)
     setMeta('property', 'og:image:width', '1200')
     setMeta('property', 'og:image:height', '630')
+    setMeta('property', 'og:image:alt', `${siteConfig.brandName}, Chembur, Mumbai`)
     setMeta('property', 'og:site_name', siteConfig.brandName)
     setMeta('name', 'twitter:card', 'summary_large_image')
     setMeta('name', 'twitter:title', pageTitle)
