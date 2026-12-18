@@ -29,8 +29,8 @@ function TeamPage() {
 
       <PageBanner
         eyebrow="Our Experts"
-        title="Meet Our"
-        accentTitle="Specialists"
+        title="Meet Our Dentists"
+        accentTitle="in Chembur"
         description="A dedicated team of experienced dental professionals committed to your long-term oral health."
         bgImage={bannerImg}
       />

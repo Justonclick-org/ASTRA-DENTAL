@@ -84,7 +84,7 @@ const DR_POINTS = [
   'MDS — Periodontology & Implantology (SDC Chennai)',
   'Specialist in Advanced Cosmetic Dentistry & Smile Makeovers',
   'Digital Smile Design (DSD) Certified Practitioner',
-  '15+ Years of Crafting Confident Smiles in Mumbai',
+  '5+ Years of Crafting Confident Smiles in Mumbai',
   'Served 5000+ patients with 98% satisfaction rate',
   'Founder — Astra Dental Clinic, Chembur, Mumbai',
 ]
@@ -129,7 +129,7 @@ const FAQS = [
   },
   {
     q: 'Why choose Dr. Amit Pawar for a Smile Makeover in Chembur?',
-    a: "Dr. Amit Pawar is a World Record Holder in Implant Dentistry, an MDS-qualified specialist in Periodontology & Implantology, and a Digital Smile Design certified practitioner. With 15+ years of experience and 5000+ smile transformations, he combines clinical precision with an artist's eye. Astra Dental Clinic is located in Chembur, Mumbai.",
+    a: "Dr. Amit Pawar is a World Record Holder for the highest number of gum (periodontal) surgeries, an MDS-qualified specialist in Periodontology & Implantology, and a Digital Smile Design certified practitioner. With 5+ years of experience and 5000+ happy patients, he combines clinical precision with an artist's eye. Astra Dental Clinic is located in Chembur, Mumbai.",
   },
   {
     q: 'Can Smile Design fix a gummy smile?',
@@ -210,6 +210,8 @@ function SmileFaq({ items }) {
 }
 
 /* ── Lead form ─────────────────────────────────────────────── */
+const WA_BASE = `https://wa.me/${siteConfig.whatsapp.replace(/\D/g, '')}`
+
 function SmileLeadForm() {
   const [fields, setFields] = useState({ name: '', mobile: '', email: '' })
   const [submitted, setSubmitted] = useState(false)
@@ -235,26 +237,40 @@ function SmileLeadForm() {
     const e2 = validate()
     if (Object.keys(e2).length) { setErrors(e2); return }
     trackEvent('generate_lead', { form_name: 'smile_consultation' })
+    trackEvent('whatsapp_click', { link_url: WA_BASE, source: 'smile_consultation_form' })
+    // The site has no backend: the request reaches the clinic through WhatsApp.
+    window.open(waUrl, '_blank')
     setSubmitted(true)
   }
 
   const waMsg = encodeURIComponent(
-    `Hi Astra Dental, I'd like a Smile Design consultation. My name is ${fields.name} and my number is ${fields.mobile}.`
+    [
+      "Hi Astra Dental, I'd like a free Smile Design analysis.",
+      '',
+      `Name: ${fields.name.trim()}`,
+      `Mobile: ${fields.mobile.trim()}`,
+      fields.email.trim() ? `Email: ${fields.email.trim()}` : null,
+    ].filter((line) => line !== null).join('\n')
   )
+  const waUrl = `${WA_BASE}?text=${waMsg}`
 
   if (submitted) {
     return (
       <div className="sm-form-success">
         <FaCheckCircle className="sm-form-success-icon" />
         <h3>Thanks, {fields.name.split(' ')[0]}!</h3>
-        <p>Dr. Amit Pawar's team will call you within 4 hours. Your photos are safe — send them securely on WhatsApp.</p>
+        <p>
+          WhatsApp has opened with your details — please tap <strong>Send</strong> so Dr. Amit Pawar&apos;s
+          team receives your request. You can also attach smile photos there.
+        </p>
         <a
-          href={`https://wa.me/919137752536?text=${waMsg}`}
+          href={waUrl}
           target="_blank"
           rel="noreferrer"
           className="sm-btn-wa"
+          data-analytics-event="whatsapp_click"
         >
-          <FaWhatsapp /> Send Photos on WhatsApp
+          <FaWhatsapp /> WhatsApp didn&apos;t open? Tap here
         </a>
       </div>
     )
@@ -301,7 +317,7 @@ function SmileLeadForm() {
       <button type="submit" className="sm-btn-submit">
         Get My Free Smile Analysis →
       </button>
-      <p className="sm-form-note">No spam. No obligation. Response within 4 hours.</p>
+      <p className="sm-form-note">No spam. No obligation. Your details are sent to us on WhatsApp.</p>
     </form>
   )
 }
@@ -326,8 +342,8 @@ function SmileMakeoverPage() {
               <span>Chembur, Mumbai · Smile Design Specialist</span>
             </div>
             <h1 className="sm-hero-headline">
-              Stop Hiding Behind<br />
-              <em className="sm-hero-accent">a Closed-Lip Smile.</em>
+              Smile Makeover in Chembur<br />
+              <em className="sm-hero-accent">Stop Hiding Your Smile.</em>
             </h1>
             <h2 className="sm-hero-h2">SMILE DESIGN &amp; RECONSTRUCTIVE MAKEOVERS — CHEMBUR, MUMBAI</h2>
             <p className="sm-hero-sub">

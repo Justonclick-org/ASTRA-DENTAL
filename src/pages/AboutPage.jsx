@@ -28,8 +28,8 @@ function AboutPage() {
 
       <PageBanner
         eyebrow="Our Story"
-        title="Built On Trust,"
-        accentTitle="Clinical Excellence"
+        title="Dental Clinic in Chembur,"
+        accentTitle="Built On Trust"
         description="A patient-first clinic committed to ethical, advanced and compassionate dental care in Chembur, Mumbai."
         bgImage={bannerImg}
       />

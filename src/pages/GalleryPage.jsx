@@ -30,8 +30,8 @@ function GalleryPage() {
 
       <PageBanner
         eyebrow="Gallery"
-        title="Smile"
-        accentTitle="Transformations"
+        title="Before & After"
+        accentTitle="Smile Transformations"
         description="Before-and-after results, clinic interiors and patient journey moments."
         bgImage={bannerImg}
       />

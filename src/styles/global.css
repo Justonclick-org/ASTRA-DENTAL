@@ -1385,7 +1385,7 @@ a.hero-stat:hover { background: var(--surface-soft); }
   outline-offset: 2px;
 }
 
-.form-grid .full { grid-column: span 2; }
+.form-grid .full { grid-column: 1 / -1; } /* full row at any column count (span 2 created a phantom 2nd column on mobile) */
 
 /* â”€â”€ Map â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .map-frame {
@@ -4935,4 +4935,72 @@ a.sm-stat-card:hover {
   .search-dialog { max-height: 100%; height: 100%; border-radius: 0; }
   .search-footer { display: none; }
   .search-result-type { min-width: 0; font-size: 10px; }
+}
+
+/* ── Mobile fixes ──────────────────────────────────────── */
+/* Slide-in animations start off-screen; clip them so the page never scrolls sideways */
+main { overflow-x: clip; }
+
+@media (max-width: 767px) {
+  /* 1fr lets wide content (forms, slot pickers) stretch the column past the screen */
+  .grid-2,
+  .grid-3,
+  .form-grid,
+  .gallery-grid,
+  .detail-grid,
+  .doctor-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .grid > *,
+  .form-grid > * { min-width: 0; }
+
+  .form-grid { padding: 20px 16px; }
+
+  /* iOS Safari zooms the page when a field's text is under 16px */
+  input,
+  select,
+  textarea { font-size: 16px !important; }
+
+  .form-grid input,
+  .form-grid select,
+  .form-grid textarea,
+  .sm-form input { width: 100%; max-width: 100%; box-sizing: border-box; }
+
+  /* Use the visible screen height (mobile browser bars hide part of 100vh) */
+  .modal-card { max-height: 90vh; max-height: 90dvh; }
+  .search-dialog { height: 100dvh; }
+
+  /* Comfortable tap targets for time slots */
+  .slot-btn { padding: 9px 14px; font-size: 0.9rem; }
+}
+
+/* ── Mobile menu fixes ─────────────────────────────────── */
+@media (max-width: 1023px) {
+  /* The desktop hover/focus rule shifted the dropdown 50% left once tapped */
+  .nav-dropdown:hover .nav-dropdown-menu,
+  .nav-dropdown:focus-within .nav-dropdown-menu { transform: none; }
+
+  .nav-dropdown-menu a { white-space: normal; }
+
+  /* Full visible height so the last links and Book button are reachable */
+  .nav-links { height: 100vh; height: 100dvh; padding-bottom: 40px; }
+}
+
+body.menu-open { overflow: hidden; }
+body.menu-open .floating-btn,
+body.menu-open .sticky-appointment-btn { display: none; }
+
+/* Desktop nav: keep every item on one line (Our Team added) */
+@media (min-width: 1024px) {
+  .nav-links > a,
+  .nav-dropdown-toggle,
+  .nav-book-btn { white-space: nowrap; }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .nav-wrap { gap: 12px; }
+  .nav-links { gap: 14px; }
+  .nav-links > a,
+  .nav-dropdown-toggle { font-size: 14px; }
+  .nav-book-btn { padding: 8px 14px; font-size: 0.82rem; }
+  .logo-image { height: 42px; }
 }

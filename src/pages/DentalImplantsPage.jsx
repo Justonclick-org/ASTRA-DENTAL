@@ -61,8 +61,8 @@ function DentalImplantsPage() {
               <span>Chembur &amp; Tilak Nagar · Implantology Specialist</span>
             </div>
             <h1 className="sm-hero-headline">
-              Permanent, Natural-Looking Teeth<br />
-              <em className="sm-hero-accent">in Days.</em>
+              Dental Implants in Chembur<br />
+              <em className="sm-hero-accent">Permanent, Natural-Looking Teeth.</em>
             </h1>
             <p className="sm-hero-sub">
               Don&rsquo;t let missing teeth dictate your life. Advanced digital dental implants

@@ -19,6 +19,7 @@ const navItems = [
   { label: 'Home',         path: '/' },
   { label: 'Problems We Solve', dropdown: problemsWeSolve },
   { label: 'About',        path: '/about' },
+  { label: 'Our Team',     path: '/our-team' },
   { label: 'Treatments',   path: '/treatments' },
   { label: 'Gallery',      path: '/gallery' },
   // Hidden as of now — re-enable by uncommenting (kept, not removed)
@@ -55,6 +56,19 @@ function Navbar() {
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
+
+  // While the mobile menu is open: stop the page behind it scrolling and hide
+  // the floating WhatsApp / Call / Book buttons that would cover the menu.
+  useEffect(() => {
+    document.body.classList.toggle('menu-open', isOpen)
+    return () => document.body.classList.remove('menu-open')
+  }, [isOpen])
+
+  // Close the mobile menu whenever the page changes
+  useEffect(() => {
+    setIsOpen(false)
+    setMobileDropdownOpen(false)
+  }, [pathname])
 
   const handleBook = () => {
     setIsOpen(false)

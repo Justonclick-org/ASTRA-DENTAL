@@ -36,6 +36,7 @@ function TreatmentDetailPage({ slug }) {
       <PageBanner
         eyebrow="Treatment Detail"
         title={treatment.title}
+        accentTitle="in Chembur"
         description={treatment.shortDescription}
         bgImage={treatment.image}
       />

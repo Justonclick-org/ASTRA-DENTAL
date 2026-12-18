@@ -25,7 +25,7 @@ function AppointmentPage() {
       <section className="appt-hero">
         <div className="container appt-hero-inner">
           <p className="eyebrow">Astra Dental Clinic · Chembur, Mumbai</p>
-          <h1>Book Your Appointment</h1>
+          <h1>Book a Dental Appointment in Chembur</h1>
           <p className="appt-hero-sub">
             Fill the form below — WhatsApp opens with your details pre-filled.<br />
             Our team confirms your slot within 2 hours.

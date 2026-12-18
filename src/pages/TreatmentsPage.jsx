@@ -29,8 +29,8 @@ function TreatmentsPage() {
 
       <PageBanner
         eyebrow="Treatments"
-        title="Personalized"
-        accentTitle="Treatment Plans"
+        title="Dental Treatments"
+        accentTitle="in Chembur, Mumbai"
         description="Every treatment begins with careful diagnosis, transparent explanation and patient-first planning."
         bgImage={bannerImg}
       />

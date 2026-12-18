@@ -29,8 +29,8 @@ function FaqPage() {
 
       <PageBanner
         eyebrow="FAQs"
-        title="Common"
-        accentTitle="Questions Answered"
+        title="Dental FAQs:"
+        accentTitle="Your Questions Answered"
         description="Clear, honest answers to the most frequently asked dental questions."
         bgImage={bannerImg}
       />

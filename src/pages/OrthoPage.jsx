@@ -73,8 +73,8 @@ function OrthoPage() {
               <span>Chembur, Mumbai · Specialist Orthodontic Care</span>
             </div>
             <h1 className="sm-hero-headline">
-              Thinking About<br />
-              <em className="sm-hero-accent">Clear Aligners or Braces?</em>
+              Clear Aligners &amp; Braces<br />
+              <em className="sm-hero-accent">in Chembur, Mumbai.</em>
             </h1>
             <p className="sm-hero-sub">
               Before you start treatment, discover what specialist orthodontists look for that
@@ -99,7 +99,7 @@ function OrthoPage() {
           </div>
           <div className="sm-hero-stats">
             <div className="sm-stat-card">
-              <span className="sm-stat-value">10+</span>
+              <span className="sm-stat-value">5+</span>
               <span className="sm-stat-label">Years Orthodontic Experience</span>
             </div>
             <div className="sm-stat-card">
@@ -301,7 +301,7 @@ function OrthoPage() {
             </a>
           </div>
           <div className="or-footer-trust">
-            <span>10+ Years Orthodontic Experience</span>
+            <span>5+ Years Orthodontic Experience</span>
             <span>Specialist Orthodontist</span>
             <span>World Record Holder-Led Clinic</span>
             <span>Digital Smile Planning</span>

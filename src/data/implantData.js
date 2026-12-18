@@ -73,7 +73,7 @@ export const implantAreas = ['Chembur', 'Tilak Nagar', 'Ghatkopar', 'Mumbai Metr
 export const implantFaqs = [
   {
     question: 'Who is the best doctor for dental implants in Chembur and Tilak Nagar?',
-    answer: 'Patients across Chembur and Tilak Nagar trust Dr. Amit Pawar at Astra Dental. As a qualified MDS Periodontist and Implantologist with over 7 years of specialized experience, Dr. Amit handles everything from routine single-tooth implants to complex full-mouth reconstructions and Zygomatic implants.',
+    answer: 'Patients across Chembur and Tilak Nagar trust Dr. Amit Pawar at Astra Dental. As a qualified MDS Periodontist and Implantologist with over 5 years of specialized experience, Dr. Amit handles everything from routine single-tooth implants to complex full-mouth reconstructions and Zygomatic implants.',
   },
   {
     question: 'How much do dental implants cost at Astra Dental in Chembur?',

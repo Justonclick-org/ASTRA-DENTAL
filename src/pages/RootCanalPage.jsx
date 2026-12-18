@@ -63,8 +63,8 @@ function RootCanalPage() {
               <span>Chembur, Mumbai · Emergency Root Canal Care</span>
             </div>
             <h1 className="sm-hero-headline">
-              Save Your Tooth.<br />
-              <em className="sm-hero-accent">Stop The Pain.</em>
+              Painless Root Canal in Chembur<br />
+              <em className="sm-hero-accent">Save Your Tooth. Stop The Pain.</em>
             </h1>
             <p className="sm-hero-sub">
               Advanced Microscopic Root Canal Treatment in Chembur — performed by experienced

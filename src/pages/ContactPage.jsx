@@ -32,8 +32,8 @@ function ContactPage() {
 
       <PageBanner
         eyebrow="Contact Us"
-        title="Get In"
-        accentTitle="Touch"
+        title="Contact Our Dental Clinic"
+        accentTitle="in Chembur"
         description="We'd love to hear from you. Reach out for appointments, questions or consultations."
         bgImage={bannerImg}
       />
