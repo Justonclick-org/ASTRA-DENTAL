@@ -15,4 +15,5 @@ export const contactInfo = {
   email: siteConfig.email,
   workingHours: siteConfig.operatingHours,
   mapEmbed: siteConfig.mapEmbed,
+  mapLink: siteConfig.mapLink,
 }
